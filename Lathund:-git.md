@@ -6,6 +6,8 @@
 1. Commita det du pushat och skriv ett meddelande om vad du pushar upp: `git commit -m "skriv meddelande här"`
 1. Push it! `git push`
 
+Nu kan du i GitHub be om en pull request, så får någon annan titta på vid kod och godkänna den inför en merge 🌻 🌷 
+
 Obs! Om det är första gången du vill pusha något i ny branch, kommer din IDE/Git säga till dig i terminalen. Kör då det föreslagna kommandot. 
 
 ## Extra 
