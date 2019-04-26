@@ -11,6 +11,6 @@ Nu kan du i GitHub be om en pull request, så får någon annan titta på vid ko
 Obs! Om det är första gången du vill pusha något i ny branch, kommer din IDE/Git säga till dig i terminalen. Kör då det föreslagna kommandot. 
 
 ## Extra 
-Vet du inte vilken branch du är i? Lista alla branches med `git branch`. Den branch du är i är stjärnmarkerad.
+**Vet du inte vilken branch du är i?** Lista alla branches med `git branch`. Den branch du är i är stjärnmarkerad.
 
-Vill du byta branch för allt det du skrev blev fult och dåligt? Då kan du behöva antingen commita eller stasha. Stasha saker du inte bryr dig: `git stash` sen kan du byta till annan branch och göra rätt. 
+**Vill du byta branch för allt det du skrev blev fult och dåligt?** Då kan du behöva antingen commita eller stasha. Stasha saker du inte bryr dig: `git stash` sen kan du byta till annan branch och göra rätt. 
