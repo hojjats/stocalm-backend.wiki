@@ -16,4 +16,4 @@ Obs! Om det är första gången du vill pusha något i ny branch, kommer din IDE
 
 **Vill du byta branch för allt det du skrev blev fult och dåligt?** Då kan du behöva antingen commita eller stasha. Stasha saker du inte bryr dig: `git stash` sen kan du byta till annan branch och göra rätt. 
 
-** Vet du inte vad du stagat/commitat? Kolla med `git status`
+**Vet du inte vad du stagat/commitat?** Kolla med `git status`
