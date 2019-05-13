@@ -1,7 +1,8 @@
-#How to run stocalm through Ionic devapp
+# How to run stocalm through Ionic devapp
 
-See https://ionicframework.com/docs/appflow/devapp :)
+See https://ionicframework.com/docs/appflow/devapp for more info :)
 
+## Step-by-step guide
 1. Download Ionic Devapp on your mobile device -> https://ionicframework.com/docs/appflow/devapp#download-the-devapp
 1. Open and log in with your Ionic account in the app
 1. Make sure both the mobile device and the computer you run the app on is connected to the same network/wifi
@@ -16,5 +17,6 @@ To exit the app, shake your phone or swipe down with three fingers.
 
 
 
-Guide written by Hojjat, edited by Fredrika :)
+
+_Guide written by Hojjat, edited by Fredrika :)_
 
